@@ -1,5 +1,4 @@
-# Sec-Mobile-Lab17
-# LAB 17 : Cracker OWASP Uncrackable Android Level 3
+# Sec-Mobile-Lab17 — OWASP Uncrackable Android Level 3
 
 ## 1. Objectifs de l’étude
 
